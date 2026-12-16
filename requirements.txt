@@ -1,0 +1,6 @@
+# Python 3.11. Versions pinned to the environment used to prepare this release.
+# The optimizer itself (main.py and the modules it imports) needs only `requests`;
+# pandas and openpyxl are used by merge.py to combine result files into CSV/Excel.
+requests==2.34.2
+pandas==3.0.5
+openpyxl==3.1.5
